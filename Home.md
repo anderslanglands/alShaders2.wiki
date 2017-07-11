@@ -50,13 +50,15 @@ Offset user data for user-defined cryptomattes is not supported.
 
 ## Release notes
 * New AOV shader named simply Cryptomatte with all global Cryptomatte options
-* Sidecar manifests work are deferred-written so they work with deferred-loaded standins
-* Removed Arnold Render Options user data
+  * Removed Arnold Render Options user data
+* Added Sidecar manifests, which are deferred-written and work with deferred-loaded standins
 * Support Integer Overrides
-* Multiple cameras work fine
-* Per-face shader assignments now work regardless of what shader is applied first (thanks to new AiShaderGlobalsGetShader() API from Solid Angle)
-* Better performance while sampling due to using a single float AOV
-* Opacity now uses built in opacity AOV rather than storing on own samples
-* Matte objects work properly (omitted from Cryptomattes)
-* cryptomatte, cryptomatte_filter, and cryptomatte_manifest_driver are all packaged into one executable
-* fixed issue with user cryptomattes behind transparency
+* Bug Fixes
+  * Fixed Multiple cameras
+  * Per-face shader assignments now work regardless of what shader is applied first (thanks to new AiShaderGlobalsGetShader() API from Solid Angle)
+  * Matte objects work properly (omitted from Cryptomattes)
+  * fixed issue with user cryptomattes behind transparency
+* Internal changes
+  * Uses float AOVs for less overhead
+  * Opacity now uses built in opacity AOV rather than storing on own samples
+  * cryptomatte, cryptomatte_filter, and cryptomatte_manifest_driver are all packaged into one executable
