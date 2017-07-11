@@ -1,6 +1,9 @@
-Welcome to the AlShaders2. This is a beta release for Arnold 5.0.1, containing (for now) only Cryptomatte. 
+Welcome to the Beta release of AlShaders2, containing the Arnold 5 implementation of Cryptomatte. 
 
 Cryptomatte in Arnold 5 sees significant changes. 
+## Requirements
+
+Arnold 5.0.1. 
 
 ## Shader
 Cryptomatte is now an AOV shader, named simply "Cryptomatte". This allows Cryptomatte to support all shaders in your scene, without those shaders needing to be built for Cryptomatte, or using a passthrough. 
