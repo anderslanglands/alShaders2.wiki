@@ -1,4 +1,4 @@
-Welcome to the Beta release of AlShaders2, containing the Arnold 5 implementation of Cryptomatte. It requires Arnold 5.0.1. 
+Welcome to AlShaders2, containing the Arnold 5 implementation of Cryptomatte. AlShaders2 requires Arnold 5.0.1. 
 
 ## Cryptomatte
 
