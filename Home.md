@@ -1,13 +1,15 @@
 Welcome to the Beta release of AlShaders2, containing the Arnold 5 implementation of Cryptomatte. It requires Arnold 5.0.1. 
 
+## Cryptomatte
+
 Cryptomatte in Arnold 5 sees significant changes. 
 
-## Shader
+### Cryptomatte Shader
 Cryptomatte is now an AOV shader, named simply "Cryptomatte". This allows Cryptomatte to support all shaders in your scene, without those shaders needing to be built for Cryptomatte, or using a passthrough. 
 
 To install the shader in your scene, connect it to the AOV shaders port on the render globals. Check with the documentation for your *toA plugin for how to do this. 
 
-## Global Cryptomatte Options
+### Global Cryptomatte Options
 Global options are now on the shader. 
 
 * Sidecar Manifests - Write the manifest to a sidecar .json file instead of into the header. Writing these is deferred until after the render, meaning that they work with deferred-loaded procedurals. 
@@ -17,16 +19,16 @@ Global options are now on the shader.
 
 The AOV ports define which AOVs the Cryptomattes are created in.
 
-## Standard Cryptomattes Overrides
+### Standard Cryptomattes Overrides
 There are also override mechanisms for changing the names of objects. These are all controlled through user data. The user data may be per object, polygon, curve, instance, etc. Manifests work properly with these, with some exceptions, such as the case of integer offsets on instanced objects. 
 
-### String overrides 
+#### String overrides 
 
     crypto_asset - Overrides the shape's name in the "asset" Cryptomatte, if defined. 
     crypto_object - Overrides the shape's name in the "object" Cryptomatte, if defined. 
     crypto_material - Overrides the shape's name in the "material" Cryptomatte, if defined. 
 
-### Integer "Offset" overrides 
+#### Integer "Offset" overrides 
 
     crypto_asset_offset
     crypto_object_offset
@@ -48,7 +50,7 @@ In addition to the Cryptomattes made with name parsing, you can now create custo
 
 Offset user data for user-defined cryptomattes is not supported. 
 
-## Release notes
+### Release notes
 * New AOV shader named simply Cryptomatte with all global Cryptomatte options
   * Removed Arnold Render Options user data
 * Added Sidecar manifests, which are deferred-written and work with deferred-loaded standins
